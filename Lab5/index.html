@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Finance App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Finance App</h1>
+
+<div id="total">Общая сумма: 0</div>
+
+<form id="transaction-form">
+
+    <input type="number" id="amount" placeholder="Сумма" required>
+
+    <select id="category" required>
+        <option value="">Категория</option>
+        <option value="Еда">Еда</option>
+        <option value="Транспорт">Транспорт</option>
+        <option value="Развлечения">Развлечения</option>
+        <option value="Зарплата">Зарплата</option>
+    </select>
+
+    <input type="text" id="description" placeholder="Описание" required>
+
+    <button type="submit">Добавить</button>
+
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Дата</th>
+            <th>Категория</th>
+            <th>Описание</th>
+            <th>Действие</th>
+        </tr>
+    </thead>
+
+    <tbody id="transactions-body"></tbody>
+</table>
+
+<div id="transaction-details">
+    <h3>Детали транзакции</h3>
+    <p>Нажмите на транзакцию</p>
+</div>
+
+<script type="module" src="./src/index.js"></script>
+
+</body>
+</html>
